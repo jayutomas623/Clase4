@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Series con Web Workers</title>
+</head>
+
+<body>
+  <h2>Generar numeros primos y buscar palabra en un parrafo</h2>
+
+  <label for="limite">¿Cuantos numeros primos quieres generar?</label>
+  <input type="number" id="limite" value="10"><br><br>
+
+  <label for="parrafo">Ingresa un parrafo: </label>
+  <textarea id="parrafo" rows="10" cols="50"></textarea><br><br>
+
+  <label for="palabra">Ingresa una palabra</label>
+  <input type="text" id="palabra">
+
+  <button id="generar">Generar</button>
+
+  <h3>Resultados:</h3>
+  <pre id="salida"></pre>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
